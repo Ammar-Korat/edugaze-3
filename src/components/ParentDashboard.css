@@ -1,0 +1,118 @@
+.parent-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0d1117 0%, #1a1f29 100%);
+  color: #fff;
+}
+
+.parent-dashboard nav {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1.2rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.child-profile {
+  background: linear-gradient(135deg, rgba(0, 123, 255, 0.1), rgba(142, 68, 173, 0.1));
+  border: 1px solid rgba(0, 123, 255, 0.3);
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 40px;
+  backdrop-filter: blur(20px);
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.child-avatar {
+  font-size: 4rem;
+  min-width: 100px;
+  text-align: center;
+}
+
+.child-info h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.child-info p {
+  color: #aaa;
+  margin-bottom: 5px;
+}
+
+.child-stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 15px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stat-label {
+  color: #aaa;
+  font-size: 0.85rem;
+}
+
+.alerts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.alert-item {
+  background: rgba(255, 193, 7, 0.1);
+  border: 1px solid rgba(255, 193, 7, 0.3);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.alert-item.success {
+  background: rgba(81, 207, 102, 0.1);
+  border-color: rgba(81, 207, 102, 0.3);
+}
+
+.alert-icon {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.alert-content h4 {
+  margin-bottom: 5px;
+  font-size: 1.05rem;
+}
+
+.alert-content p {
+  color: #aaa;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .child-profile {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .child-stats {
+    justify-content: center;
+  }
+}
